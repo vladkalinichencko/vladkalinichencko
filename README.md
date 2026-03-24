@@ -1,4 +1,4 @@
 - 👋 Hi, I’m @vladkalinichenko
-- 👀 I’m interested in design, art and programming
-- 🌱 I’m currently learning maths and IT, as well as graphic design and 3D-modelling by myself
-- 💞️ I’m looking to collaborate on AR/VR and AI projects
+- 👀 I’m interested in AI and programming
+- 🌱 I’m currently studying math and IT
+- 💞️ I’m looking to collaborate on AI projects
